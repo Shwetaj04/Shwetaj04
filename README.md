@@ -1,4 +1,4 @@
-# Hi, I'm Shweta! 👋
+# Hi there, I'm Shweta! 👋
 
 ### Electronics & Communication Engineering Student | Aspiring Embedded Systems Engineer
 
